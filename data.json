@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T16:31:09.618854+00:00",
+  "updated": "2026-11-29T16:39:07.326808+00:00",
   "count": 694,
   "items": [
     {
@@ -6710,7 +6710,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -7089,7 +7089,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -9888,7 +9888,7 @@
         "45 RPM",
         "Gatefold"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Herbie+Hancock+Head+Hunters",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -10189,7 +10189,7 @@
         "45 RPM",
         "Mono"
       ],
-      "preorder": true,
+      "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Julie+London+Julie+Is+Her+Name",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -10266,7 +10266,7 @@
         "Mono",
         "Gatefold"
       ],
-      "preorder": true,
+      "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Duke+Ellington+Masterpieces+By+Ellington",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -10529,7 +10529,7 @@
       "specs": [
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Kenny+Burrell+Bluesey+Burrell",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -10589,7 +10589,7 @@
         "45 RPM",
         "Gatefold"
       ],
-      "preorder": true,
+      "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Ry+Cooder+Buena+Vista+Social+Club",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -10836,7 +10836,7 @@
       "specs": [
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=John+Coltrane+Soultrane",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -11023,7 +11023,7 @@
       "specs": [
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Arnett+Cobb+Ballads+By+Cobb",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -11158,7 +11158,7 @@
         "45 RPM",
         "Gatefold"
       ],
-      "preorder": true,
+      "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=The+Ray+Brown+Trio+Soular+Energy",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -12107,7 +12107,7 @@
       "specs": [
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Jimmy+Witherspoon+Evenin%27+Blues+Analogue+Productions",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -12541,7 +12541,7 @@
       "specs": [
         "Gatefold"
       ],
-      "preorder": true,
+      "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Holly+Cole+Trio+Don%27t+Smoke+In+Bed",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
