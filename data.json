@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:39:07.326808+00:00",
+  "updated": "2026-11-30T20:41:37.915596+00:00",
   "count": 694,
   "items": [
     {
@@ -6060,7 +6060,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Blue Note — Classic Vinyl Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -6602,7 +6602,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -6872,7 +6872,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -6944,7 +6944,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -7053,7 +7053,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -7197,7 +7197,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -9393,7 +9393,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Verve — Vault Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -10226,7 +10226,7 @@
       "specs": [
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Clark+Terry%2C+Freddie+Hubbard%2C+Dizzy+Gillespie%2C+Oscar+Peterson+The+Alternate+Blues",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -10500,6 +10500,24 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
+      "id": "7012952473806",
+      "label_id": "analogue_productions",
+      "title": "Kenny Burrell - Bluesey Burrell - Analogue Productions LP",
+      "url": "https://www.theingroove.com/products/kenny-burrell-bluesey-burrell-analog-productions-lp",
+      "price": "39.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/products/APRJ_29__81986__04062012115104-5781.jpg?v=1653529456",
+      "published_at": "2022-05-25T18:46:58-07:00",
+      "created_at": "2022-05-25T18:44:14-07:00",
+      "specs": [
+        "180g"
+      ],
+      "preorder": true,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Kenny+Burrell+Bluesey+Burrell",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
       "id": "6569008857294",
       "label_id": "analogue_productions",
       "title": "Various Artists - The Sound Of Jazz - Analogue Productions 33rpm LP",
@@ -10513,24 +10531,6 @@
       ],
       "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Various+Artists+The+Sound+Of+Jazz",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
-      "id": "7012952473806",
-      "label_id": "analogue_productions",
-      "title": "Kenny Burrell - Bluesey Burrell - Analogue Productions LP",
-      "url": "https://www.theingroove.com/products/kenny-burrell-bluesey-burrell-analog-productions-lp",
-      "price": "39.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/products/APRJ_29__81986__04062012115104-5781.jpg?v=1653529456",
-      "published_at": "2022-05-25T18:46:58-07:00",
-      "created_at": "2022-05-25T18:44:14-07:00",
-      "specs": [
-        "180g"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Kenny+Burrell+Bluesey+Burrell",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
@@ -10994,24 +10994,6 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
-      "id": "7195679359182",
-      "label_id": "analogue_productions",
-      "title": "Eric Dolphy - Outward Bound - Analogue Productions LP",
-      "url": "https://www.theingroove.com/products/eric-dolphy-outward-bound-analogue-productions-lp",
-      "price": "39.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/APRJ_8236__81995__05082017101753-8537.jpg?v=1682540697",
-      "published_at": "2023-04-26T13:24:55-07:00",
-      "created_at": "2023-04-26T13:24:55-07:00",
-      "specs": [
-        "180g"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Eric+Dolphy+Outward+Bound",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
       "id": "7220243497166",
       "label_id": "analogue_productions",
       "title": "Arnett Cobb - Ballads By Cobb - Analogue Productions LP  (Stereo)",
@@ -11025,6 +11007,24 @@
       ],
       "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Arnett+Cobb+Ballads+By+Cobb",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
+      "id": "7195679359182",
+      "label_id": "analogue_productions",
+      "title": "Eric Dolphy - Outward Bound - Analogue Productions LP",
+      "url": "https://www.theingroove.com/products/eric-dolphy-outward-bound-analogue-productions-lp",
+      "price": "39.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/APRJ_8236__81995__05082017101753-8537.jpg?v=1682540697",
+      "published_at": "2023-04-26T13:24:55-07:00",
+      "created_at": "2023-04-26T13:24:55-07:00",
+      "specs": [
+        "180g"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Eric+Dolphy+Outward+Bound",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
@@ -11044,6 +11044,27 @@
       ],
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Holly+Cole+Temptation",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
+      "id": "7255555539150",
+      "label_id": "analogue_productions",
+      "title": "Charles Mingus - The Clown - Analogue Productions 45rpm LP",
+      "url": "https://www.theingroove.com/products/pre-order-charles-mingus-the-clown-analogue-productions-45rpm-lp",
+      "price": "59.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AAPA_060-45__181805__09122023115430-9021.jpg?v=1694707426",
+      "published_at": "2023-09-14T09:04:00-07:00",
+      "created_at": "2023-09-14T09:02:28-07:00",
+      "specs": [
+        "180g",
+        "45 RPM",
+        "Mono",
+        "Gatefold"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Charles+Mingus+The+Clown",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
@@ -11081,27 +11102,6 @@
       ],
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Eric+Dolphy+Far+Cry",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
-      "id": "7255555539150",
-      "label_id": "analogue_productions",
-      "title": "Charles Mingus - The Clown - Analogue Productions 45rpm LP",
-      "url": "https://www.theingroove.com/products/pre-order-charles-mingus-the-clown-analogue-productions-45rpm-lp",
-      "price": "59.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AAPA_060-45__181805__09122023115430-9021.jpg?v=1694707426",
-      "published_at": "2023-09-14T09:04:00-07:00",
-      "created_at": "2023-09-14T09:02:28-07:00",
-      "specs": [
-        "180g",
-        "45 RPM",
-        "Mono",
-        "Gatefold"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Charles+Mingus+The+Clown",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
@@ -11329,6 +11329,24 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
+      "id": "7232336134350",
+      "label_id": "analogue_productions",
+      "title": "Arnett Cobb - Party Time - Analogue Productions LP",
+      "url": "https://www.theingroove.com/products/arnett-cobb-party-time-analogue-productions-lp",
+      "price": "39.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/aplppr7165b__28579.jpg?v=1689455391",
+      "published_at": "2023-07-15T17:00:03-07:00",
+      "created_at": "2023-07-15T14:09:44-07:00",
+      "specs": [
+        "180g"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Arnett+Cobb+Party+Time",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
       "id": "6569154150606",
       "label_id": "analogue_productions",
       "title": "Holly Cole Trio - Don't Smoke In Bed - Analogue Productions 45rpm LP",
@@ -11381,24 +11399,6 @@
       ],
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Jackie+McLean+4%2C+5%2C+and+6",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
-      "id": "7232336134350",
-      "label_id": "analogue_productions",
-      "title": "Arnett Cobb - Party Time - Analogue Productions LP",
-      "url": "https://www.theingroove.com/products/arnett-cobb-party-time-analogue-productions-lp",
-      "price": "39.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/aplppr7165b__28579.jpg?v=1689455391",
-      "published_at": "2023-07-15T17:00:03-07:00",
-      "created_at": "2023-07-15T14:09:44-07:00",
-      "specs": [
-        "180g"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Arnett+Cobb+Party+Time",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
@@ -11585,6 +11585,24 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
+      "id": "7542898000078",
+      "label_id": "analogue_productions",
+      "title": "Duke Ellington - The Ellington Suites - Analogue Productions Pablo LP",
+      "url": "https://www.theingroove.com/products/pre-order-duke-ellington-the-ellington-suites-acoustic-sounds-pablo-lp",
+      "price": "39.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/aplppab187__05096.jpg?v=1738091239",
+      "published_at": "2025-01-28T14:37:30-07:00",
+      "created_at": "2025-01-28T12:08:09-07:00",
+      "specs": [
+        "180g"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Duke+Ellington+The+Ellington+Suites",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
       "id": "7506347524302",
       "label_id": "analogue_productions",
       "title": "Shelly Manne & Jack Marshall - Sounds Unheard Of! - Analogue Productions LP",
@@ -11638,24 +11656,6 @@
       ],
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Eric+Dolphy+Out+There",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
-      "id": "7542898000078",
-      "label_id": "analogue_productions",
-      "title": "Duke Ellington - The Ellington Suites - Analogue Productions Pablo LP",
-      "url": "https://www.theingroove.com/products/pre-order-duke-ellington-the-ellington-suites-acoustic-sounds-pablo-lp",
-      "price": "39.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/aplppab187__05096.jpg?v=1738091239",
-      "published_at": "2025-01-28T14:37:30-07:00",
-      "created_at": "2025-01-28T12:08:09-07:00",
-      "specs": [
-        "180g"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Duke+Ellington+The+Ellington+Suites",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
