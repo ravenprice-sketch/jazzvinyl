@@ -3043,7 +3043,6 @@
       ],
       "preorder": false,
       "label_name": "Blue Note — Tone Poet Series",
-      "release_date": "2026-12-04",
       "blurb": "",
       "first_seen": "2026-10-13T15:31:47.370768+00:00"
     },
@@ -3062,7 +3061,6 @@
       ],
       "preorder": false,
       "label_name": "Blue Note — Tone Poet Series",
-      "release_date": "2026-12-04",
       "blurb": "",
       "first_seen": "2026-10-13T15:31:47.370768+00:00"
     },
@@ -7393,7 +7391,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -7753,7 +7751,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -8037,9 +8035,8 @@
         "AAA",
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Craft Recordings — OJC Series",
-      "release_date": "2026-12-04",
       "blurb": "",
       "first_seen": "2026-10-13T15:31:47.370768+00:00"
     },
@@ -8056,9 +8053,8 @@
         "AAA",
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Craft Recordings — OJC Series",
-      "release_date": "2026-12-04",
       "blurb": "",
       "first_seen": "2026-10-13T15:31:47.370768+00:00"
     },
@@ -8077,7 +8073,6 @@
       ],
       "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
-      "release_date": "2026-12-04",
       "blurb": "",
       "first_seen": "2026-10-13T15:31:47.370768+00:00"
     },
@@ -8094,9 +8089,8 @@
         "AAA",
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Craft Recordings — OJC Series",
-      "release_date": "2026-12-04",
       "blurb": "",
       "first_seen": "2026-10-13T15:31:47.370768+00:00"
     }

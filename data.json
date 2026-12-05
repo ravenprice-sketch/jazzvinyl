@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:34:44.402479+00:00",
+  "updated": "2026-12-05T16:44:52.902962+00:00",
   "count": 694,
   "items": [
     {
@@ -53,7 +53,6 @@
       ],
       "preorder": false,
       "label_name": "Blue Note — Tone Poet Series",
-      "release_date": "2026-12-04",
       "blurb": "",
       "first_seen": "2026-10-13T15:31:47.370768+00:00"
     },
@@ -72,7 +71,6 @@
       ],
       "preorder": false,
       "label_name": "Blue Note — Tone Poet Series",
-      "release_date": "2026-12-04",
       "blurb": "",
       "first_seen": "2026-10-13T15:31:47.370768+00:00"
     },
@@ -6346,9 +6344,8 @@
         "AAA",
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Craft Recordings — OJC Series",
-      "release_date": "2026-12-04",
       "blurb": "",
       "first_seen": "2026-10-13T15:31:47.370768+00:00"
     },
@@ -6365,9 +6362,8 @@
         "AAA",
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Craft Recordings — OJC Series",
-      "release_date": "2026-12-04",
       "blurb": "",
       "first_seen": "2026-10-13T15:31:47.370768+00:00"
     },
@@ -6386,7 +6382,6 @@
       ],
       "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
-      "release_date": "2026-12-04",
       "blurb": "",
       "first_seen": "2026-10-13T15:31:47.370768+00:00"
     },
@@ -6403,9 +6398,8 @@
         "AAA",
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Craft Recordings — OJC Series",
-      "release_date": "2026-12-04",
       "blurb": "",
       "first_seen": "2026-10-13T15:31:47.370768+00:00"
     },
@@ -7017,7 +7011,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -7179,7 +7173,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -10731,25 +10725,6 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
-      "id": "7423380226254",
-      "label_id": "analogue_productions",
-      "title": "Thelonious Monk Quartet - Misterioso - Analogue Productions LP",
-      "url": "https://www.theingroove.com/products/pre-order-thelonious-monk-misterioso-analogue-productions-lp",
-      "price": "39.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AAPJ_1133__68275__01242024102234-8982_41030822-16da-41dd-a88b-a35be9561103.jpg?v=1784330038",
-      "published_at": "2024-05-15T18:36:49-07:00",
-      "created_at": "2024-05-15T18:00:29-07:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Thelonious+Monk+Quartet+Misterioso",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
       "id": "7096336515278",
       "label_id": "analogue_productions",
       "title": "Bill Evans - Riverside Recordings - Analogue Productions LP Box Set",
@@ -10764,6 +10739,25 @@
       ],
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Bill+Evans+Riverside+Recordings",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
+      "id": "7423380226254",
+      "label_id": "analogue_productions",
+      "title": "Thelonious Monk Quartet - Misterioso - Analogue Productions LP",
+      "url": "https://www.theingroove.com/products/pre-order-thelonious-monk-misterioso-analogue-productions-lp",
+      "price": "39.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AAPJ_1133__68275__01242024102234-8982_41030822-16da-41dd-a88b-a35be9561103.jpg?v=1784330038",
+      "published_at": "2024-05-15T18:36:49-07:00",
+      "created_at": "2024-05-15T18:00:29-07:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Thelonious+Monk+Quartet+Misterioso",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
@@ -11220,24 +11214,6 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
-      "id": "7542899114190",
-      "label_id": "analogue_productions",
-      "title": "Count Basie 6 - Kansas City - Analogue Productions Pablo LP",
-      "url": "https://www.theingroove.com/products/pre-order-count-basie-kansas-city-6-acoustic-sounds-pablo-lp",
-      "price": "39.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/aplppab197__81523.jpg?v=1738091975",
-      "published_at": "2025-01-28T14:37:09-07:00",
-      "created_at": "2025-01-28T12:21:25-07:00",
-      "specs": [
-        "180g"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Count+Basie+6+Kansas+City",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
       "id": "6569016819918",
       "label_id": "analogue_productions",
       "title": "Holly Cole - Temptation - Analogue Productions LP",
@@ -11251,6 +11227,24 @@
       ],
       "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Holly+Cole+Temptation",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
+      "id": "7542899114190",
+      "label_id": "analogue_productions",
+      "title": "Count Basie 6 - Kansas City - Analogue Productions Pablo LP",
+      "url": "https://www.theingroove.com/products/pre-order-count-basie-kansas-city-6-acoustic-sounds-pablo-lp",
+      "price": "39.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/aplppab197__81523.jpg?v=1738091975",
+      "published_at": "2025-01-28T14:37:09-07:00",
+      "created_at": "2025-01-28T12:21:25-07:00",
+      "specs": [
+        "180g"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Count+Basie+6+Kansas+City",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
@@ -12363,6 +12357,25 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
+      "id": "7542899769550",
+      "label_id": "analogue_productions",
+      "title": "Benny Carter & Oscar Peterson - Benny Carter Meets Oscar Peterson - Analogue Productions Pablo LP",
+      "url": "https://www.theingroove.com/products/pre-order-benny-carter-oscar-peterson-benny-carter-meets-oscar-peterson-acoustic-sounds-pablo-series-lp",
+      "price": "39.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/aplppab192__52630.jpg?v=1738092789",
+      "published_at": "2025-01-28T14:34:56-07:00",
+      "created_at": "2025-01-28T12:33:53-07:00",
+      "specs": [
+        "180g",
+        "Gatefold"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Benny+Carter+%26+Oscar+Peterson+Benny+Carter+Meets+Oscar+Peterson",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
       "id": "7360833650894",
       "label_id": "analogue_productions",
       "title": "Ella Fitzgerald - Take Love Easy - Analogue Productions Pablo LP",
@@ -12412,25 +12425,6 @@
       ],
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Count+Basie+%26+Joe+Turner+The+Bosses",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
-      "id": "7542899769550",
-      "label_id": "analogue_productions",
-      "title": "Benny Carter & Oscar Peterson - Benny Carter Meets Oscar Peterson - Analogue Productions Pablo LP",
-      "url": "https://www.theingroove.com/products/pre-order-benny-carter-oscar-peterson-benny-carter-meets-oscar-peterson-acoustic-sounds-pablo-series-lp",
-      "price": "39.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/aplppab192__52630.jpg?v=1738092789",
-      "published_at": "2025-01-28T14:34:56-07:00",
-      "created_at": "2025-01-28T12:33:53-07:00",
-      "specs": [
-        "180g",
-        "Gatefold"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Benny+Carter+%26+Oscar+Peterson+Benny+Carter+Meets+Oscar+Peterson",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
