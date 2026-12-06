@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T16:44:52.902962+00:00",
+  "updated": "2026-12-06T16:45:26.509493+00:00",
   "count": 694,
   "items": [
     {
@@ -4311,7 +4311,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Blue Note — Classic Vinyl Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -6776,7 +6776,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -9882,7 +9882,7 @@
         "45 RPM",
         "Gatefold"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Herbie+Hancock+Head+Hunters",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -10087,7 +10087,7 @@
       "specs": [
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Kenny+Dorham+Quiet+Kenny",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -11043,6 +11043,26 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
+      "id": "7506348212430",
+      "label_id": "analogue_productions",
+      "title": "The Ray Brown Trio - Soular Energy - Analogue Productions 45 RPM LP",
+      "url": "https://www.theingroove.com/products/pre-order-the-ray-brown-trio-soular-energy-analogue-productions-45-rpm-lp",
+      "price": "59.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/aplp268-45b__14806.jpg?v=1728584558",
+      "published_at": "2024-10-10T14:22:45-07:00",
+      "created_at": "2024-10-10T11:24:49-07:00",
+      "specs": [
+        "180g",
+        "45 RPM",
+        "Gatefold"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=The+Ray+Brown+Trio+Soular+Energy",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
       "id": "7255555539150",
       "label_id": "analogue_productions",
       "title": "Charles Mingus - The Clown - Analogue Productions 45rpm LP",
@@ -11096,26 +11116,6 @@
       ],
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Eric+Dolphy+Far+Cry",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
-      "id": "7506348212430",
-      "label_id": "analogue_productions",
-      "title": "The Ray Brown Trio - Soular Energy - Analogue Productions 45 RPM LP",
-      "url": "https://www.theingroove.com/products/pre-order-the-ray-brown-trio-soular-energy-analogue-productions-45-rpm-lp",
-      "price": "59.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/aplp268-45b__14806.jpg?v=1728584558",
-      "published_at": "2024-10-10T14:22:45-07:00",
-      "created_at": "2024-10-10T11:24:49-07:00",
-      "specs": [
-        "180g",
-        "45 RPM",
-        "Gatefold"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=The+Ray+Brown+Trio+Soular+Energy",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
