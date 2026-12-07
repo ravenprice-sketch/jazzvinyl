@@ -2803,7 +2803,7 @@
         "180g",
         "Gatefold"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Blue Note — Tone Poet Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -3023,7 +3023,7 @@
         "Mono",
         "Gatefold"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Blue Note — Tone Poet Series",
       "blurb": "",
       "first_seen": "2026-09-14T14:36:28.954510+00:00"
@@ -3099,6 +3099,41 @@
       "label_name": "Blue Note — Tone Poet Series",
       "blurb": "",
       "first_seen": "2026-11-09T18:08:54.508871+00:00"
+    },
+    "15518761517247": {
+      "id": "15518761517247",
+      "label_id": "bluenote_tone_poet",
+      "title": "Carmell Jones – Business Meetin’  LP (Tone Poet Vinyl Series)",
+      "url": "https://store.bluenote.com/products/carmell-jones-business-meetin-lp-tone-poet-vinyl-series",
+      "price": "38.98",
+      "image": "https://cdn.shopify.com/s/files/1/1418/3572/files/CarmellJones_BusinessMeetin_1LP-ProductShot_1000px.png?v=1796169362",
+      "published_at": "2026-12-07T09:00:35-05:00",
+      "created_at": "2026-12-01T18:43:52-05:00",
+      "specs": [
+        "180g"
+      ],
+      "preorder": false,
+      "label_name": "Blue Note — Tone Poet Series",
+      "blurb": "",
+      "first_seen": "2026-12-07T21:15:52.060404+00:00"
+    },
+    "15518757945535": {
+      "id": "15518757945535",
+      "label_id": "bluenote_tone_poet",
+      "title": "Lee Morgan – Charisma LP (Tone Poet Vinyl Series)",
+      "url": "https://store.bluenote.com/products/lee-morgan-charisma-lp-tone-poet-vinyl-series",
+      "price": "38.98",
+      "image": "https://cdn.shopify.com/s/files/1/1418/3572/files/LeeMorgan_Charisma_PROD_SHOT.png?v=1796169878",
+      "published_at": "2026-12-07T09:00:34-05:00",
+      "created_at": "2026-12-01T18:43:12-05:00",
+      "specs": [
+        "180g",
+        "Gatefold"
+      ],
+      "preorder": false,
+      "label_name": "Blue Note — Tone Poet Series",
+      "blurb": "",
+      "first_seen": "2026-12-07T21:15:52.060404+00:00"
     }
   },
   "bluenote_classic": {
@@ -9838,7 +9873,7 @@
         "180g",
         "Gatefold"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Verve — Acoustic Sounds Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -11704,7 +11739,9 @@
     "uv_ted-nash-like-someone-in-love-verve-acoustic-sounds-series": "2026-10-22T13:20:40.616479+00:00",
     "15452443443391": "2026-11-09T18:08:54.508871+00:00",
     "15452443541695": "2026-11-09T18:08:54.508871+00:00",
-    "uv_pepper-adams-pepper-adams-plays-charles-mingus-blue-note-tone-poet-edition": "2026-11-17T17:20:35.526219+00:00"
+    "uv_pepper-adams-pepper-adams-plays-charles-mingus-blue-note-tone-poet-edition": "2026-11-17T17:20:35.526219+00:00",
+    "15518761517247": "2026-12-07T21:15:52.060404+00:00",
+    "15518757945535": "2026-12-07T21:15:52.060404+00:00"
   },
   "analogue_productions": {
     "7065419186382": {
@@ -15043,6 +15080,17 @@
       "discs": 2,
       "image": "https://upcomingvinyl.com/pics/covers/c/crosby-stills-nash-young-daylight-again.jpg",
       "url": "https://upcomingvinyl.com/record/crosby-stills-nash-young-daylight-again"
+    },
+    "death-cab-for-cutie-plans-1796651942": {
+      "slug": "death-cab-for-cutie-plans-1796651942",
+      "title": "Death Cab for Cutie - Plans",
+      "release_date": "2026-12-25",
+      "styles": [
+        "alternative"
+      ],
+      "discs": 2,
+      "image": "https://upcomingvinyl.com/pics/covers/d/death-cab-for-cutie-plans-1796651942.jpg",
+      "url": "https://upcomingvinyl.com/record/death-cab-for-cutie-plans-1796651942"
     }
   },
   "craft_contemporary": {
