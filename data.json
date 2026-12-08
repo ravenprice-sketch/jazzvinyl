@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T21:15:52.065129+00:00",
-  "count": 696,
+  "updated": "2026-12-08T19:57:13.820007+00:00",
+  "count": 697,
   "items": [
     {
       "id": "15518761517247",
@@ -40,8 +40,8 @@
     {
       "id": "15452443443391",
       "label_id": "bluenote_tone_poet",
-      "title": "Donald Bryd - Free Form LP (Tone Poet Vinyl Series)",
-      "url": "https://store.bluenote.com/products/donald-bryd-free-form-lp-tone-poet-vinyl-series",
+      "title": "Donald Byrd - Free Form LP (Tone Poet Vinyl Series)",
+      "url": "https://store.bluenote.com/products/donald-byrd-free-form-lp-tone-poet-vinyl-series",
       "price": "38.98",
       "image": "https://cdn.shopify.com/s/files/1/1418/3572/files/DonaldByrd_FreeForm_1LP-ProductShot_1000px.png?v=1793907362",
       "published_at": "2026-11-09T09:00:02-05:00",
@@ -159,7 +159,7 @@
         "Mono",
         "Gatefold"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Blue Note — Tone Poet Series",
       "blurb": "",
       "first_seen": "2026-09-14T14:36:28.954510+00:00"
@@ -6475,24 +6475,6 @@
       "first_seen": "2026-08-19T08:26:53.556418+00:00"
     },
     {
-      "id": "15040373981551",
-      "label_id": "craft_ojc",
-      "title": "A Charlie Brown Christmas (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/vince-guaraldi-trio-a-charlie-brown-christmas-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/Charlie_Brown_Christmas_Pack_Shot_REVISED_w_obi_LP.png?v=1786571345",
-      "published_at": "2026-08-18T09:30:07-05:00",
-      "created_at": "2026-08-11T14:51:09-05:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": true,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-08-19T08:26:53.556418+00:00"
-    },
-    {
       "id": "14998442443119",
       "label_id": "craft_ojc",
       "title": "Coltrane (Original Jazz Classics Series) (180g LP)",
@@ -6601,42 +6583,6 @@
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
     },
     {
-      "id": "14848168591727",
-      "label_id": "craft_ojc",
-      "title": "From All Sides (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/vince-guaraldi-bola-sete-from-all-sides-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00962GuaraldiandSete-FromAllSidesDropShadowwobi.png?v=1766010882",
-      "published_at": "2026-05-05T16:52:54-05:00",
-      "created_at": "2025-12-17T16:35:02-06:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": true,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
-      "id": "14848755007855",
-      "label_id": "craft_ojc",
-      "title": "Full House (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/wes-montgomery-full-house-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00961WesMontgomery-FullHousePackShotwobi_1.png?v=1766091982",
-      "published_at": "2026-01-07T09:30:05-06:00",
-      "created_at": "2025-12-18T15:09:51-06:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": true,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
       "id": "14782652744047",
       "label_id": "craft_ojc",
       "title": "Surf Ride (Original Jazz Classics Series) (180g LP)",
@@ -6668,42 +6614,6 @@
         "180g"
       ],
       "preorder": false,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
-      "id": "14782679286127",
-      "label_id": "craft_ojc",
-      "title": "Plus 4 (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/sonny-rollins-plus-4-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00870SonnyRollins-Plus4DropShadowwobi.png?v=1756233820",
-      "published_at": "2025-08-27T09:45:08-05:00",
-      "created_at": "2025-08-26T13:46:04-05:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": true,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
-      "id": "14782703403375",
-      "label_id": "craft_ojc",
-      "title": "Soul Junction (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/the-red-garland-trio-soul-junction-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00869RedGarlandQuintet-SoulJunctionPackShotwobi.png?v=1756236912",
-      "published_at": "2025-08-27T09:45:10-05:00",
-      "created_at": "2025-08-26T14:39:59-05:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -6763,24 +6673,6 @@
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
     },
     {
-      "id": "14734313750895",
-      "label_id": "craft_ojc",
-      "title": "Kenny Burrell (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/kenny-burrell-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00861KennyBurrellPackShotwobi.png?v=1750448762",
-      "published_at": "2025-06-25T09:30:04-05:00",
-      "created_at": "2025-06-20T14:42:10-05:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": true,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
       "id": "14734334558575",
       "label_id": "craft_ojc",
       "title": "Kenny Drew Trio (Original Jazz Classics Series) (180g LP)",
@@ -6794,24 +6686,6 @@
         "180g"
       ],
       "preorder": false,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
-      "id": "14734356840815",
-      "label_id": "craft_ojc",
-      "title": "Sonny's Dream (Birth Of The New Cool) (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/sonnys-dream-birth-of-the-new-cool-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00864SonnyCriss-Sonny_sDreampackshotwobi.png?v=1750449568",
-      "published_at": "2025-06-25T09:30:06-05:00",
-      "created_at": "2025-06-20T14:58:30-05:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -6871,6 +6745,313 @@
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
     },
     {
+      "id": "14647567155567",
+      "label_id": "craft_ojc",
+      "title": "Walkin' (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/walkin-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00853MilesDavis-Walkin_PackShotwobi.png?v=1734736404",
+      "published_at": "2025-01-09T09:38:20-06:00",
+      "created_at": "2024-12-20T17:12:21-06:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": false,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "14647560536431",
+      "label_id": "craft_ojc",
+      "title": "Virtuoso (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/virtuoso-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00849JoePass-GuitarPackShotwobi.png?v=1734734249",
+      "published_at": "2025-12-12T14:32:53-06:00",
+      "created_at": "2024-12-20T16:36:58-06:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": false,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "8724349386917",
+      "label_id": "craft_ojc",
+      "title": "Latin Kick (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/latin-kick-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00807CalTjader-LatinKickPackShotwobi.png?v=1718598860",
+      "published_at": "2024-06-18T09:30:03-05:00",
+      "created_at": "2024-06-16T23:35:34-05:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": false,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "8724332249253",
+      "label_id": "craft_ojc",
+      "title": "Monk's Music (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/monks-music-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00725TheloniousMonk-Monk_sMusicPackShotwobi.png?v=1718597901",
+      "published_at": "2024-06-18T09:30:01-05:00",
+      "created_at": "2024-06-16T23:20:40-05:00",
+      "specs": [
+        "AAA",
+        "180g",
+        "Mono"
+      ],
+      "preorder": false,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "8227307454629",
+      "label_id": "craft_ojc",
+      "title": "The Tony Bennett Bill Evans Album (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/tony-bennett-bill-evans-the-tony-bennett-bill-evans-album-180g-lp-black",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00613TonyBennettBillEvansPackShotwithobi.png?v=1690577995",
+      "published_at": "2023-10-17T23:40:13-05:00",
+      "created_at": "2023-07-28T15:55:37-05:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": false,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "8186394640549",
+      "label_id": "craft_ojc",
+      "title": "Waltz For Debby (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/waltz-for-debby-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/OJC_BillEvans_WaltzDebby_OBI_Packshot.png?v=1682622263",
+      "published_at": "2023-12-22T10:57:28-06:00",
+      "created_at": "2023-04-27T13:57:28-05:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": false,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "8186405093541",
+      "label_id": "craft_ojc",
+      "title": "Sunday At The Village Vanguard (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/sunday-at-the-village-vanguard-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/OJC_BillEvans_VillageVanguard_OBI_Packshot.png?v=1682627621",
+      "published_at": "2023-12-23T14:15:51-06:00",
+      "created_at": "2023-04-27T15:30:11-05:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": false,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "8434296422565",
+      "label_id": "craft_ojc",
+      "title": "Miles (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/miles-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00722MilesDavisQuintet-MilesPackShotwobi.png?v=1709245442",
+      "published_at": "2024-03-05T09:30:03-06:00",
+      "created_at": "2024-02-29T16:23:53-06:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": false,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "8434246090917",
+      "label_id": "craft_ojc",
+      "title": "Groovy (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/groovy-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00719RedGarlandTrio-GroovyPackShot_sRGBwobi.png?v=1709244260",
+      "published_at": "2024-07-08T11:21:53-05:00",
+      "created_at": "2024-02-29T13:47:37-06:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": false,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "8360910946469",
+      "label_id": "craft_ojc",
+      "title": "Caravan (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/caravan-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00717ArtBlakey-CaravanPackShotwobi.png?v=1705076912",
+      "published_at": "2024-07-08T11:13:51-05:00",
+      "created_at": "2024-01-11T17:03:07-06:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": false,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "15040373981551",
+      "label_id": "craft_ojc",
+      "title": "A Charlie Brown Christmas (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/vince-guaraldi-trio-a-charlie-brown-christmas-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/Charlie_Brown_Christmas_Pack_Shot_REVISED_w_obi_LP.png?v=1786571345",
+      "published_at": "2026-08-18T09:30:07-05:00",
+      "created_at": "2026-08-11T14:51:09-05:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": true,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-08-19T08:26:53.556418+00:00"
+    },
+    {
+      "id": "14848168591727",
+      "label_id": "craft_ojc",
+      "title": "From All Sides (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/vince-guaraldi-bola-sete-from-all-sides-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00962GuaraldiandSete-FromAllSidesDropShadowwobi.png?v=1766010882",
+      "published_at": "2026-05-05T16:52:54-05:00",
+      "created_at": "2025-12-17T16:35:02-06:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": true,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "14848755007855",
+      "label_id": "craft_ojc",
+      "title": "Full House (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/wes-montgomery-full-house-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00961WesMontgomery-FullHousePackShotwobi_1.png?v=1766091982",
+      "published_at": "2026-01-07T09:30:05-06:00",
+      "created_at": "2025-12-18T15:09:51-06:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": true,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "14782679286127",
+      "label_id": "craft_ojc",
+      "title": "Plus 4 (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/sonny-rollins-plus-4-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00870SonnyRollins-Plus4DropShadowwobi.png?v=1756233820",
+      "published_at": "2025-08-27T09:45:08-05:00",
+      "created_at": "2025-08-26T13:46:04-05:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": true,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "14782703403375",
+      "label_id": "craft_ojc",
+      "title": "Soul Junction (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/the-red-garland-trio-soul-junction-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00869RedGarlandQuintet-SoulJunctionPackShotwobi.png?v=1756236912",
+      "published_at": "2025-08-27T09:45:10-05:00",
+      "created_at": "2025-08-26T14:39:59-05:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": true,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "14734313750895",
+      "label_id": "craft_ojc",
+      "title": "Kenny Burrell (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/kenny-burrell-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00861KennyBurrellPackShotwobi.png?v=1750448762",
+      "published_at": "2025-06-25T09:30:04-05:00",
+      "created_at": "2025-06-20T14:42:10-05:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": true,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
+      "id": "14734356840815",
+      "label_id": "craft_ojc",
+      "title": "Sonny's Dream (Birth Of The New Cool) (Original Jazz Classics Series) (180g LP)",
+      "url": "https://craftrecordings.com/products/sonnys-dream-birth-of-the-new-cool-original-jazz-classics-series-180g-lp",
+      "price": "39.00",
+      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00864SonnyCriss-Sonny_sDreampackshotwobi.png?v=1750449568",
+      "published_at": "2025-06-25T09:30:06-05:00",
+      "created_at": "2025-06-20T14:58:30-05:00",
+      "specs": [
+        "AAA",
+        "180g"
+      ],
+      "preorder": true,
+      "label_name": "Craft Recordings — OJC Series",
+      "blurb": "",
+      "first_seen": "2026-06-06T15:13:39.393119+00:00"
+    },
+    {
       "id": "14699903025519",
       "label_id": "craft_ojc",
       "title": "Moon Beams (Original Jazz Classics Series) (180g LP)",
@@ -6925,42 +7106,6 @@
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
     },
     {
-      "id": "14647567155567",
-      "label_id": "craft_ojc",
-      "title": "Walkin' (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/walkin-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00853MilesDavis-Walkin_PackShotwobi.png?v=1734736404",
-      "published_at": "2025-01-09T09:38:20-06:00",
-      "created_at": "2024-12-20T17:12:21-06:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": false,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
-      "id": "14647560536431",
-      "label_id": "craft_ojc",
-      "title": "Virtuoso (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/virtuoso-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00849JoePass-GuitarPackShotwobi.png?v=1734734249",
-      "published_at": "2025-12-12T14:32:53-06:00",
-      "created_at": "2024-12-20T16:36:58-06:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": false,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
       "id": "14647532814703",
       "label_id": "craft_ojc",
       "title": "The Incredible Jazz Guitar Of Wes Montgomery (Original Jazz Classics Series) (180g LP)",
@@ -6979,24 +7124,6 @@
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
     },
     {
-      "id": "8724349386917",
-      "label_id": "craft_ojc",
-      "title": "Latin Kick (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/latin-kick-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00807CalTjader-LatinKickPackShotwobi.png?v=1718598860",
-      "published_at": "2024-06-18T09:30:03-05:00",
-      "created_at": "2024-06-16T23:35:34-05:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": false,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
       "id": "8724340900005",
       "label_id": "craft_ojc",
       "title": "Blue’s Moods (Original Jazz Classics Series) (180g LP)",
@@ -7010,25 +7137,6 @@
         "180g"
       ],
       "preorder": true,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
-      "id": "8724332249253",
-      "label_id": "craft_ojc",
-      "title": "Monk's Music (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/monks-music-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00725TheloniousMonk-Monk_sMusicPackShotwobi.png?v=1718597901",
-      "published_at": "2024-06-18T09:30:01-05:00",
-      "created_at": "2024-06-16T23:20:40-05:00",
-      "specs": [
-        "AAA",
-        "180g",
-        "Mono"
-      ],
-      "preorder": false,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -7160,24 +7268,6 @@
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
     },
     {
-      "id": "8227307454629",
-      "label_id": "craft_ojc",
-      "title": "The Tony Bennett Bill Evans Album (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/tony-bennett-bill-evans-the-tony-bennett-bill-evans-album-180g-lp-black",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00613TonyBennettBillEvansPackShotwithobi.png?v=1690577995",
-      "published_at": "2023-10-17T23:40:13-05:00",
-      "created_at": "2023-07-28T15:55:37-05:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": false,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
       "id": "8186405388453",
       "label_id": "craft_ojc",
       "title": "Eastern Sounds (Original Jazz Classics Series) (180g LP)",
@@ -7196,24 +7286,6 @@
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
     },
     {
-      "id": "8186394640549",
-      "label_id": "craft_ojc",
-      "title": "Waltz For Debby (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/waltz-for-debby-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/OJC_BillEvans_WaltzDebby_OBI_Packshot.png?v=1682622263",
-      "published_at": "2023-12-22T10:57:28-06:00",
-      "created_at": "2023-04-27T13:57:28-05:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": false,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
       "id": "8186404634789",
       "label_id": "craft_ojc",
       "title": "Mal/2 (Original Jazz Classics Series) (180g LP)",
@@ -7222,24 +7294,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/OJC_MalWaldron_Mal2_OBI_Packshot.png?v=1682627330",
       "published_at": "2023-12-22T15:04:14-06:00",
       "created_at": "2023-04-27T15:24:23-05:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": true,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
-      "id": "8186405093541",
-      "label_id": "craft_ojc",
-      "title": "Sunday At The Village Vanguard (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/sunday-at-the-village-vanguard-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/OJC_BillEvans_VillageVanguard_OBI_Packshot.png?v=1682627621",
-      "published_at": "2023-12-23T14:15:51-06:00",
-      "created_at": "2023-04-27T15:30:11-05:00",
       "specs": [
         "AAA",
         "180g"
@@ -7286,42 +7340,6 @@
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
     },
     {
-      "id": "8434296422565",
-      "label_id": "craft_ojc",
-      "title": "Miles (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/miles-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00722MilesDavisQuintet-MilesPackShotwobi.png?v=1709245442",
-      "published_at": "2024-03-05T09:30:03-06:00",
-      "created_at": "2024-02-29T16:23:53-06:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": false,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
-      "id": "8434246090917",
-      "label_id": "craft_ojc",
-      "title": "Groovy (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/groovy-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00719RedGarlandTrio-GroovyPackShot_sRGBwobi.png?v=1709244260",
-      "published_at": "2024-07-08T11:21:53-05:00",
-      "created_at": "2024-02-29T13:47:37-06:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": false,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
       "id": "8434246353061",
       "label_id": "craft_ojc",
       "title": "Kenny Burrell & John Coltrane (Original Jazz Classics Series) (180g LP)",
@@ -7335,24 +7353,6 @@
         "180g"
       ],
       "preorder": true,
-      "label_name": "Craft Recordings — OJC Series",
-      "blurb": "",
-      "first_seen": "2026-06-06T15:13:39.393119+00:00"
-    },
-    {
-      "id": "8360910946469",
-      "label_id": "craft_ojc",
-      "title": "Caravan (Original Jazz Classics Series) (180g LP)",
-      "url": "https://craftrecordings.com/products/caravan-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
-      "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00717ArtBlakey-CaravanPackShotwobi.png?v=1705076912",
-      "published_at": "2024-07-08T11:13:51-05:00",
-      "created_at": "2024-01-11T17:03:07-06:00",
-      "specs": [
-        "AAA",
-        "180g"
-      ],
-      "preorder": false,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -9878,7 +9878,7 @@
         "180g",
         "45 RPM"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Stan+Getz+%26+Joao+Gilberto+Getz+and+Gilberto",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -10262,6 +10262,26 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
+      "id": "6569017409742",
+      "label_id": "analogue_productions",
+      "title": "Duke Ellington - Masterpieces By Ellington - Analogue Productions 33rpm LP",
+      "url": "https://www.theingroove.com/products/duke-ellington-masterpieces-by-ellington-analog-productions-lp-1",
+      "price": "39.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AAPJ_4418__98200__02142020021805-1535.jpg?v=1784329431",
+      "published_at": "2021-04-02T15:21:04-07:00",
+      "created_at": "2021-04-02T15:21:05-07:00",
+      "specs": [
+        "180g",
+        "Mono",
+        "Gatefold"
+      ],
+      "preorder": true,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Duke+Ellington+Masterpieces+By+Ellington",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
       "id": "6569014984910",
       "label_id": "analogue_productions",
       "title": "Billie Holiday - All Or Nothing At All - Analogue Productions LP",
@@ -10277,26 +10297,6 @@
       ],
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Billie+Holiday+All+Or+Nothing+At+All",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
-      "id": "6569017409742",
-      "label_id": "analogue_productions",
-      "title": "Duke Ellington - Masterpieces By Ellington - Analogue Productions 33rpm LP",
-      "url": "https://www.theingroove.com/products/duke-ellington-masterpieces-by-ellington-analog-productions-lp-1",
-      "price": "39.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AAPJ_4418__98200__02142020021805-1535.jpg?v=1784329431",
-      "published_at": "2021-04-02T15:21:04-07:00",
-      "created_at": "2021-04-02T15:21:05-07:00",
-      "specs": [
-        "180g",
-        "Mono",
-        "Gatefold"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Duke+Ellington+Masterpieces+By+Ellington",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
@@ -10342,6 +10342,26 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
+      "id": "7616422478030",
+      "label_id": "analogue_productions",
+      "title": "Miles Davis - Kind of Blue (Corrected Speed) - Analogue Productions LP",
+      "url": "https://www.theingroove.com/products/pre-order-miles-davis-kind-of-blue-corrected-speed-analogue-productions-lp",
+      "price": "64.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AAPJ_8163__186328__10082025100003-4010.jpg?v=1760903381",
+      "published_at": "2025-10-09T14:47:24-07:00",
+      "created_at": "2025-10-09T14:39:15-07:00",
+      "specs": [
+        "180g",
+        "45 RPM",
+        "Gatefold"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Miles+Davis+Kind+of+Blue",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
       "id": "6569008890062",
       "label_id": "analogue_productions",
       "title": "Duke Ellington - Masterpieces By Ellington (Mono) - Analogue Productions 45rpm LP",
@@ -10358,26 +10378,6 @@
       ],
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Duke+Ellington+Masterpieces+By+Ellington",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
-      "id": "7616422478030",
-      "label_id": "analogue_productions",
-      "title": "Miles Davis - Kind of Blue (Corrected Speed) - Analogue Productions LP",
-      "url": "https://www.theingroove.com/products/pre-order-miles-davis-kind-of-blue-corrected-speed-analogue-productions-lp",
-      "price": "64.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AAPJ_8163__186328__10082025100003-4010.jpg?v=1760903381",
-      "published_at": "2025-10-09T14:47:24-07:00",
-      "created_at": "2025-10-09T14:39:15-07:00",
-      "specs": [
-        "180g",
-        "45 RPM",
-        "Gatefold"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Miles+Davis+Kind+of+Blue",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
@@ -12575,6 +12575,26 @@
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
+      "id": "7699757564110",
+      "label_id": "analogue_productions",
+      "title": "Bill Evans Trio - Explorations - Analogue Productions 45rpm LP",
+      "url": "https://www.theingroove.com/products/bill-evans-trio-explorations-analogue-productions-45rpm-lp",
+      "price": "59.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AJAZ_9351__12984__01152009112959-9125.jpg?v=1779318628",
+      "published_at": "2026-05-22T16:11:40-07:00",
+      "created_at": "2026-05-20T16:12:55-07:00",
+      "specs": [
+        "AAA",
+        "180g",
+        "45 RPM"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Bill+Evans+Trio+Explorations",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-12-08T19:57:13.816019+00:00"
     },
     {
       "id": "7542901768398",

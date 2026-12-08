@@ -3023,7 +3023,7 @@
         "Mono",
         "Gatefold"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Blue Note — Tone Poet Series",
       "blurb": "",
       "first_seen": "2026-09-14T14:36:28.954510+00:00"
@@ -3067,8 +3067,8 @@
     "15452443443391": {
       "id": "15452443443391",
       "label_id": "bluenote_tone_poet",
-      "title": "Donald Bryd - Free Form LP (Tone Poet Vinyl Series)",
-      "url": "https://store.bluenote.com/products/donald-bryd-free-form-lp-tone-poet-vinyl-series",
+      "title": "Donald Byrd - Free Form LP (Tone Poet Vinyl Series)",
+      "url": "https://store.bluenote.com/products/donald-byrd-free-form-lp-tone-poet-vinyl-series",
       "price": "38.98",
       "image": "https://cdn.shopify.com/s/files/1/1418/3572/files/DonaldByrd_FreeForm_1LP-ProductShot_1000px.png?v=1793907362",
       "published_at": "2026-11-09T09:00:02-05:00",
@@ -7864,7 +7864,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -11741,7 +11741,8 @@
     "15452443541695": "2026-11-09T18:08:54.508871+00:00",
     "uv_pepper-adams-pepper-adams-plays-charles-mingus-blue-note-tone-poet-edition": "2026-11-17T17:20:35.526219+00:00",
     "15518761517247": "2026-12-07T21:15:52.060404+00:00",
-    "15518757945535": "2026-12-07T21:15:52.060404+00:00"
+    "15518757945535": "2026-12-07T21:15:52.060404+00:00",
+    "7699757564110": "2026-12-08T19:57:13.816019+00:00"
   },
   "analogue_productions": {
     "7065419186382": {
@@ -11922,7 +11923,7 @@
         "180g",
         "45 RPM"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Stan+Getz+%26+Joao+Gilberto+Getz+and+Gilberto",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -12360,7 +12361,7 @@
         "Mono",
         "Gatefold"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Duke+Ellington+Masterpieces+By+Ellington",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -14727,6 +14728,26 @@
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-09-07T13:50:23.276471+00:00"
+    },
+    "7699757564110": {
+      "id": "7699757564110",
+      "label_id": "analogue_productions",
+      "title": "Bill Evans Trio - Explorations - Analogue Productions 45rpm LP",
+      "url": "https://www.theingroove.com/products/bill-evans-trio-explorations-analogue-productions-45rpm-lp",
+      "price": "59.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AJAZ_9351__12984__01152009112959-9125.jpg?v=1779318628",
+      "published_at": "2026-05-22T16:11:40-07:00",
+      "created_at": "2026-05-20T16:12:55-07:00",
+      "specs": [
+        "AAA",
+        "180g",
+        "45 RPM"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Bill+Evans+Trio+Explorations",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-12-08T19:57:13.816019+00:00"
     }
   },
   "_upcoming": {
@@ -14763,17 +14784,6 @@
       "discs": 2,
       "image": "https://upcomingvinyl.com/pics/covers/n/nat-king-cole-after-midnight-the-complete-sessions-blue-note-tone-poet-series.jpg",
       "url": "https://upcomingvinyl.com/record/nat-king-cole-after-midnight-the-complete-sessions-blue-note-tone-poet-series"
-    },
-    "coleman-hawkins-wrapped-tight-verve-acoustic-sounds-series": {
-      "slug": "coleman-hawkins-wrapped-tight-verve-acoustic-sounds-series",
-      "title": "Coleman Hawkins - Wrapped Tight (Verve Acoustic Sounds Series)",
-      "release_date": "2026-10-23",
-      "styles": [
-        "jazz"
-      ],
-      "discs": 1,
-      "image": "https://upcomingvinyl.com/pics/covers/c/coleman-hawkins-wrapped-tight-verve-acoustic-sounds-series.jpg",
-      "url": "https://upcomingvinyl.com/record/coleman-hawkins-wrapped-tight-verve-acoustic-sounds-series"
     },
     "billy-mitchell-this-is-billy-mitchell-verve-vault-series": {
       "slug": "billy-mitchell-this-is-billy-mitchell-verve-vault-series",
@@ -14938,15 +14948,6 @@
       "image": "https://upcomingvinyl.com/pics/covers/o/oscar-peterson-trio-west-side-story-verve-acoustic-sounds-series.jpg",
       "url": "https://upcomingvinyl.com/record/oscar-peterson-trio-west-side-story-verve-acoustic-sounds-series"
     },
-    "roger-who-s-next": {
-      "slug": "roger-who-s-next",
-      "title": "Roger - Who's Next",
-      "release_date": "2026-10-23",
-      "styles": [],
-      "discs": 1,
-      "image": "https://upcomingvinyl.com/pics/covers/r/roger-who-s-next.jpg",
-      "url": "https://upcomingvinyl.com/record/roger-who-s-next"
-    },
     "curtis-fuller-volume-3-blue-note-tone-poet-series": {
       "slug": "curtis-fuller-volume-3-blue-note-tone-poet-series",
       "title": "Curtis Fuller - Volume 3 (Blue Note Tone Poet Series)",
@@ -14979,60 +14980,6 @@
       "discs": 1,
       "image": "https://upcomingvinyl.com/pics/covers/t/ted-nash-like-someone-in-love-verve-acoustic-sounds-series.jpg",
       "url": "https://upcomingvinyl.com/record/ted-nash-like-someone-in-love-verve-acoustic-sounds-series"
-    },
-    "dolly-parton-trio": {
-      "slug": "dolly-parton-trio",
-      "title": "Dolly Parton - Trio",
-      "release_date": "2026-10-23",
-      "styles": [
-        "folk",
-        "rock"
-      ],
-      "discs": 3,
-      "image": "https://upcomingvinyl.com/pics/covers/d/dolly-parton-trio.jpg",
-      "url": "https://upcomingvinyl.com/record/dolly-parton-trio"
-    },
-    "ry-cooder-chicken-skin-music-1792588706": {
-      "slug": "ry-cooder-chicken-skin-music-1792588706",
-      "title": "Ry Cooder - Chicken Skin Music",
-      "release_date": "2026-10-23",
-      "styles": [
-        "rock"
-      ],
-      "discs": 2,
-      "image": "https://upcomingvinyl.com/pics/covers/r/ry-cooder-chicken-skin-music-1792588706.jpg",
-      "url": "https://upcomingvinyl.com/record/ry-cooder-chicken-skin-music-1792588706"
-    },
-    "ry-cooder-paris-texas-original-soundtrack": {
-      "slug": "ry-cooder-paris-texas-original-soundtrack",
-      "title": "Ry Cooder - Paris, Texas Original Soundtrack",
-      "release_date": "2026-10-23",
-      "styles": [
-        "soundtrack"
-      ],
-      "discs": 2,
-      "image": "https://upcomingvinyl.com/pics/covers/r/ry-cooder-paris-texas-original-soundtrack.jpg",
-      "url": "https://upcomingvinyl.com/record/ry-cooder-paris-texas-original-soundtrack"
-    },
-    "societa-corelli-vivaldi-the-four-seasons": {
-      "slug": "societa-corelli-vivaldi-the-four-seasons",
-      "title": "Societa Corelli - Vivaldi: The Four Seasons",
-      "release_date": "2026-10-23",
-      "styles": [],
-      "discs": 2,
-      "image": "https://upcomingvinyl.com/pics/covers/s/societa-corelli-vivaldi-the-four-seasons.jpg",
-      "url": "https://upcomingvinyl.com/record/societa-corelli-vivaldi-the-four-seasons"
-    },
-    "the-ramones-ramones": {
-      "slug": "the-ramones-ramones",
-      "title": "The Ramones - Ramones",
-      "release_date": "2026-10-23",
-      "styles": [
-        "rock"
-      ],
-      "discs": 2,
-      "image": "https://upcomingvinyl.com/pics/covers/t/the-ramones-ramones.jpg",
-      "url": "https://upcomingvinyl.com/record/the-ramones-ramones"
     },
     "donald-byrd-free-form-blue-note-tone-poet-edition": {
       "slug": "donald-byrd-free-form-blue-note-tone-poet-edition",
