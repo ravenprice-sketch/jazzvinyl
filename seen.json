@@ -11780,7 +11780,11 @@
     "15518757945535": "2026-12-07T21:15:52.060404+00:00",
     "7699757564110": "2026-12-08T19:57:13.816019+00:00",
     "15540461928815": "2026-12-11T00:56:52.936220+00:00",
-    "15565244596591": "2026-12-11T00:56:52.936220+00:00"
+    "15565244596591": "2026-12-11T00:56:52.936220+00:00",
+    "uv_donald-byrd-free-form-blue-note-tone-poet-edition": "2026-12-12T01:02:16.568678+00:00",
+    "uv_carmell-jones-business-meetin-blue-note-tone-poet-edition": "2026-12-12T01:02:16.568678+00:00",
+    "uv_thelonious-monk-brilliant-corners-original-jazz-classics-series": "2026-12-12T01:02:16.568678+00:00",
+    "uv_wes-montgomery-trio-the-wes-montgomery-trio-original-jazz-classics-series": "2026-12-12T01:02:16.568678+00:00"
   },
   "analogue_productions": {
     "7065419186382": {
@@ -15099,6 +15103,40 @@
       "discs": 2,
       "image": "https://upcomingvinyl.com/pics/covers/t/the-ramones-ramones.jpg",
       "url": "https://upcomingvinyl.com/record/the-ramones-ramones"
+    },
+    "carmell-jones-business-meetin-blue-note-tone-poet-edition": {
+      "slug": "carmell-jones-business-meetin-blue-note-tone-poet-edition",
+      "title": "Carmell Jones - Business Meetin' (Blue Note Tone Poet Edition)",
+      "release_date": "2027-02-05",
+      "styles": [
+        "jazz"
+      ],
+      "discs": 1,
+      "image": "https://upcomingvinyl.com/pics/covers/c/carmell-jones-business-meetin-blue-note-tone-poet-edition.jpg",
+      "url": "https://upcomingvinyl.com/record/carmell-jones-business-meetin-blue-note-tone-poet-edition"
+    },
+    "thelonious-monk-brilliant-corners-original-jazz-classics-series": {
+      "slug": "thelonious-monk-brilliant-corners-original-jazz-classics-series",
+      "title": "Thelonious Monk - Brilliant Corners (Original Jazz Classics Series)",
+      "release_date": "2027-01-22",
+      "styles": [
+        "jazz",
+        "soul"
+      ],
+      "discs": 1,
+      "image": "https://upcomingvinyl.com/pics/covers/t/thelonious-monk-brilliant-corners-original-jazz-classics-series.jpg",
+      "url": "https://upcomingvinyl.com/record/thelonious-monk-brilliant-corners-original-jazz-classics-series"
+    },
+    "wes-montgomery-trio-the-wes-montgomery-trio-original-jazz-classics-series": {
+      "slug": "wes-montgomery-trio-the-wes-montgomery-trio-original-jazz-classics-series",
+      "title": "Wes Montgomery Trio - The Wes Montgomery Trio (Original Jazz Classics Series)",
+      "release_date": "2027-01-22",
+      "styles": [
+        "jazz"
+      ],
+      "discs": 1,
+      "image": "https://upcomingvinyl.com/pics/covers/w/wes-montgomery-trio-the-wes-montgomery-trio-original-jazz-classics-series.jpg",
+      "url": "https://upcomingvinyl.com/record/wes-montgomery-trio-the-wes-montgomery-trio-original-jazz-classics-series"
     }
   },
   "craft_contemporary": {
