@@ -3114,6 +3114,7 @@
       ],
       "preorder": false,
       "label_name": "Blue Note — Tone Poet Series",
+      "release_date": "2027-02-05",
       "blurb": "",
       "first_seen": "2026-12-07T21:15:52.060404+00:00"
     },
@@ -5377,7 +5378,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Blue Note — Classic Vinyl Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -8144,6 +8145,7 @@
       ],
       "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
+      "release_date": "2027-01-22",
       "blurb": "",
       "first_seen": "2026-12-11T00:56:52.936220+00:00"
     },
@@ -8162,6 +8164,7 @@
       ],
       "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
+      "release_date": "2027-01-22",
       "blurb": "",
       "first_seen": "2026-12-11T00:56:52.936220+00:00"
     }
@@ -9909,7 +9912,7 @@
         "180g",
         "Gatefold"
       ],
-      "preorder": true,
+      "preorder": false,
       "label_name": "Verve — Acoustic Sounds Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -10327,7 +10330,6 @@
       ],
       "preorder": true,
       "label_name": "Verve — Acoustic Sounds Series",
-      "release_date": "2026-12-11",
       "blurb": "",
       "first_seen": "2026-10-17T11:54:20.186225+00:00"
     },
@@ -10851,7 +10853,6 @@
       ],
       "preorder": true,
       "label_name": "Verve — Vault Series",
-      "release_date": "2026-12-11",
       "blurb": "",
       "first_seen": "2026-10-17T11:54:20.186225+00:00"
     },
@@ -12802,7 +12803,7 @@
         "45 RPM",
         "Gatefold"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Miles+Davis+Kind+of+Blue",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -12840,7 +12841,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Thelonious+Monk+Brilliant+Corners",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
