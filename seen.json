@@ -5342,7 +5342,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Blue Note — Classic Vinyl Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -6057,7 +6057,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Blue Note — Classic Vinyl Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -11947,7 +11947,7 @@
         "180g",
         "Mono"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Sonny+Rollins+Saxophone+Colossus",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -15081,29 +15081,6 @@
       "discs": 2,
       "image": "https://upcomingvinyl.com/pics/covers/d/death-cab-for-cutie-plans-1796651942.jpg",
       "url": "https://upcomingvinyl.com/record/death-cab-for-cutie-plans-1796651942"
-    },
-    "dolly-parton-trio": {
-      "slug": "dolly-parton-trio",
-      "title": "Dolly Parton - Trio",
-      "release_date": "2026-10-30",
-      "styles": [
-        "folk",
-        "rock"
-      ],
-      "discs": 3,
-      "image": "https://upcomingvinyl.com/pics/covers/d/dolly-parton-trio.jpg",
-      "url": "https://upcomingvinyl.com/record/dolly-parton-trio"
-    },
-    "the-ramones-ramones": {
-      "slug": "the-ramones-ramones",
-      "title": "The Ramones - Ramones",
-      "release_date": "2026-10-30",
-      "styles": [
-        "rock"
-      ],
-      "discs": 2,
-      "image": "https://upcomingvinyl.com/pics/covers/t/the-ramones-ramones.jpg",
-      "url": "https://upcomingvinyl.com/record/the-ramones-ramones"
     },
     "carmell-jones-business-meetin-blue-note-tone-poet-edition": {
       "slug": "carmell-jones-business-meetin-blue-note-tone-poet-edition",

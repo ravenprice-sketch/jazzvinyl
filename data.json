@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T23:23:42.506292+00:00",
+  "updated": "2026-12-15T04:19:39.872404+00:00",
   "count": 695,
   "items": [
     {
@@ -5504,7 +5504,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Blue Note — Classic Vinyl Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -6255,7 +6255,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Blue Note — Classic Vinyl Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -9841,7 +9841,7 @@
         "180g",
         "Mono"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Sonny+Rollins+Saxophone+Colossus",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
