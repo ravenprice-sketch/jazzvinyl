@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:19:39.872404+00:00",
+  "updated": "2026-12-16T03:22:53.920508+00:00",
   "count": 695,
   "items": [
     {
@@ -6362,7 +6362,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Blue Note — Classic Vinyl Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -6977,7 +6977,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -11673,24 +11673,6 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
-      "id": "7195535704270",
-      "label_id": "analogue_productions",
-      "title": "Eric Dolphy - Out There - Analogue Productions LP",
-      "url": "https://www.theingroove.com/products/eric-dolphy-out-there-stereo-lp",
-      "price": "39.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/APRJ_8252__77078__09262016092406-3620.jpg?v=1682467579",
-      "published_at": "2023-04-26T14:00:02-07:00",
-      "created_at": "2023-04-25T17:06:17-07:00",
-      "specs": [
-        "180g"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Eric+Dolphy+Out+There",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
       "id": "7254368092366",
       "label_id": "analogue_productions",
       "title": "Charles Mingus - Oh Yeah - Analogue Productions 45rpm LP",
@@ -11707,6 +11689,24 @@
       ],
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Charles+Mingus+Oh+Yeah",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
+      "id": "7195535704270",
+      "label_id": "analogue_productions",
+      "title": "Eric Dolphy - Out There - Analogue Productions LP",
+      "url": "https://www.theingroove.com/products/eric-dolphy-out-there-stereo-lp",
+      "price": "39.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/APRJ_8252__77078__09262016092406-3620.jpg?v=1682467579",
+      "published_at": "2023-04-26T14:00:02-07:00",
+      "created_at": "2023-04-25T17:06:17-07:00",
+      "specs": [
+        "180g"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Eric+Dolphy+Out+There",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
