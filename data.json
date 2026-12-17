@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:35:24.847642+00:00",
+  "updated": "2026-12-17T14:48:10.240967+00:00",
   "count": 695,
   "items": [
     {
@@ -9879,7 +9879,7 @@
         "180g",
         "Gatefold"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Dave+Brubeck+Quartet+Time+Out",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
@@ -10219,7 +10219,7 @@
         "45 RPM",
         "Mono"
       ],
-      "preorder": false,
+      "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Julie+London+Julie+Is+Her+Name",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
