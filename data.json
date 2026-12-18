@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:48:10.240967+00:00",
+  "updated": "2026-12-18T14:35:00.972844+00:00",
   "count": 695,
   "items": [
     {
@@ -269,7 +269,7 @@
         "180g",
         "Gatefold"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Blue Note — Tone Poet Series",
       "blurb": "",
       "first_seen": "2026-06-08T18:12:03.633406+00:00"
@@ -7947,7 +7947,7 @@
       "label_id": "verve_acoustic",
       "title": "Illinois Jacquet:  Swing's The Thing (Acoustic Sounds Series) LP",
       "url": "https://store.ververecords.com/products/illinois-jacquet-swings-the-thing-acoustic-sounds-series-lp",
-      "price": "17.54",
+      "price": "31.18",
       "image": "https://cdn.shopify.com/s/files/1/0523/0447/8357/files/swingsthething.png?v=1758910759",
       "published_at": "2025-09-29T09:00:37-04:00",
       "created_at": "2025-09-25T19:21:23-04:00",
@@ -7983,7 +7983,7 @@
       "label_id": "verve_acoustic",
       "title": "Coleman Hawkins - Coleman Hawkins and Confrères (Verve Acoustic Sounds Series) LP",
       "url": "https://store.ververecords.com/products/coleman-hawkins-coleman-hawkins-and-confreres-verve-acoustic-sounds-series-lp",
-      "price": "12.47",
+      "price": "31.18",
       "image": "https://cdn.shopify.com/s/files/1/0523/0447/8357/files/ColemanHawkins-ColemanHawkinsandConfreres.png?v=1757433563",
       "published_at": "2025-09-12T08:59:59-04:00",
       "created_at": "2025-09-09T11:58:36-04:00",
@@ -8676,7 +8676,7 @@
       "label_id": "verve_acoustic",
       "title": "Billie Holiday: Songs For Distingué Lovers (Verve Acoustic Sounds Series) LP",
       "url": "https://store.ververecords.com/products/billie-holiday-songs-for-distingue-lovers-verve-acoustic-sounds-series-lp",
-      "price": "31.18",
+      "price": "17.86",
       "image": "https://cdn.shopify.com/s/files/1/0523/0447/8357/files/BILLIE_HOLIDAY_SFDL_PROD_SHOT.png?v=1781711464",
       "published_at": "2023-05-05T08:58:47-04:00",
       "created_at": "2023-05-02T10:14:43-04:00",
@@ -8868,7 +8868,7 @@
       "label_id": "verve_acoustic",
       "title": "Bill Evans: Trio '65 (Verve Acoustic Sounds Series) LP",
       "url": "https://store.ververecords.com/products/bill-evans-trio-65-verve-acoustic-sounds-series-lp",
-      "price": "31.18",
+      "price": "17.12",
       "image": "https://cdn.shopify.com/s/files/1/0523/0447/8357/files/BILLEVANS_TRIO_65_PRODSHOT.png?v=1781713921",
       "published_at": "2022-01-05T09:00:27-05:00",
       "created_at": "2021-12-17T10:13:23-05:00",
@@ -9046,7 +9046,7 @@
       "label_id": "verve_acoustic",
       "title": "Bill Evans: Trio '64 (Verve Acoustic Sounds Series) LP",
       "url": "https://store.ververecords.com/products/bill-evans-trio-64-verve-acoustic-sounds-series-lp",
-      "price": "31.18",
+      "price": "18.87",
       "image": "https://cdn.shopify.com/s/files/1/0523/0447/8357/files/BILLEVANS_TRIO_64_PRODSHOT.png?v=1781715677",
       "published_at": "2021-08-27T12:55:55-04:00",
       "created_at": "2021-08-17T15:38:13-04:00",
@@ -9688,7 +9688,7 @@
       "label_id": "verve_vault",
       "title": "Focus (Verve Vault Series) LP",
       "url": "https://store.ververecords.com/products/focus-verve-vault-series-lp",
-      "price": "10.63",
+      "price": "22.38",
       "image": "https://cdn.shopify.com/s/files/1/0523/0447/8357/files/StanGetz_Focus_VerveVaultSeries.png?v=1757691123",
       "published_at": "2025-09-17T09:00:29-04:00",
       "created_at": "2025-09-12T11:13:49-04:00",
@@ -10187,25 +10187,6 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
-      "id": "7327191662798",
-      "label_id": "analogue_productions",
-      "title": "John Coltrane - Ballads Analogue Productions 45rpm UHQR LP",
-      "url": "https://www.theingroove.com/products/pre-order-john-coltrane-ballads-analogue-productions-45rpm-uhqr-lp",
-      "price": "149.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/TEMPAUHQR_0008-45__175753__02062024021116-4471.jpg?v=1707330187",
-      "published_at": "2024-02-07T11:24:06-07:00",
-      "created_at": "2024-02-07T11:22:58-07:00",
-      "specs": [
-        "200g",
-        "45 RPM"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=John+Coltrane+Ballads+Analogue+Productions+UHQR",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
       "id": "6569009119438",
       "label_id": "analogue_productions",
       "title": "Julie London - Julie Is Her Name - Analogue Productions 45rpm LP",
@@ -10221,6 +10202,25 @@
       ],
       "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Julie+London+Julie+Is+Her+Name",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
+      "id": "7327191662798",
+      "label_id": "analogue_productions",
+      "title": "John Coltrane - Ballads Analogue Productions 45rpm UHQR LP",
+      "url": "https://www.theingroove.com/products/pre-order-john-coltrane-ballads-analogue-productions-45rpm-uhqr-lp",
+      "price": "149.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/TEMPAUHQR_0008-45__175753__02062024021116-4471.jpg?v=1707330187",
+      "published_at": "2024-02-07T11:24:06-07:00",
+      "created_at": "2024-02-07T11:22:58-07:00",
+      "specs": [
+        "200g",
+        "45 RPM"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=John+Coltrane+Ballads+Analogue+Productions+UHQR",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
