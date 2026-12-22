@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:27:54.328018+00:00",
+  "updated": "2026-12-22T15:29:05.308294+00:00",
   "count": 696,
   "items": [
     {
@@ -11973,6 +11973,22 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
+      "id": "6569021112526",
+      "label_id": "analogue_productions",
+      "title": "Oscar Peterson Trio - West Side Story - Analogue Productions LP",
+      "url": "https://www.theingroove.com/products/oscar-peterson-trio-west-side-story-analog-productions-lp",
+      "price": "59.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/products/original_99e05cd4-b419-455f-b9b0-ff8a65b582f6.jpg?v=1617402292",
+      "published_at": "2021-04-02T15:24:51-07:00",
+      "created_at": "2021-04-02T15:24:52-07:00",
+      "specs": [],
+      "preorder": true,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Oscar+Peterson+Trio+West+Side+Story",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
       "id": "6569193439438",
       "label_id": "analogue_productions",
       "title": "Hugh Masekela - Hope - Analogue Productions LP Box Set",
@@ -12047,22 +12063,6 @@
       ],
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Jackie+McLean+Jackie%27s+Pal",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
-      "id": "6569021112526",
-      "label_id": "analogue_productions",
-      "title": "Oscar Peterson Trio - West Side Story - Analogue Productions LP",
-      "url": "https://www.theingroove.com/products/oscar-peterson-trio-west-side-story-analog-productions-lp",
-      "price": "59.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/products/original_99e05cd4-b419-455f-b9b0-ff8a65b582f6.jpg?v=1617402292",
-      "published_at": "2021-04-02T15:24:51-07:00",
-      "created_at": "2021-04-02T15:24:52-07:00",
-      "specs": [],
-      "preorder": true,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Oscar+Peterson+Trio+West+Side+Story",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
