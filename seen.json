@@ -14661,6 +14661,7 @@
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Bill+Evans+Trio+At+Shelly%27s+Manne-Hole",
       "label_name": "Analogue Productions — Jazz",
+      "release_date": "2027-01-08",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
@@ -15053,6 +15054,17 @@
       "discs": 1,
       "image": "https://upcomingvinyl.com/pics/covers/w/wes-montgomery-trio-the-wes-montgomery-trio-original-jazz-classics-series.jpg",
       "url": "https://upcomingvinyl.com/record/wes-montgomery-trio-the-wes-montgomery-trio-original-jazz-classics-series"
+    },
+    "bill-evans-trio-at-shelly-s-manne-hole-1778319336": {
+      "slug": "bill-evans-trio-at-shelly-s-manne-hole-1778319336",
+      "title": "Bill Evans Trio - AT Shelly's Manne-Hole",
+      "release_date": "2027-01-08",
+      "styles": [
+        "jazz"
+      ],
+      "discs": 2,
+      "image": "https://upcomingvinyl.com/pics/covers/b/bill-evans-trio-at-shelly-s-manne-hole-1778319336.jpg",
+      "url": "https://upcomingvinyl.com/record/bill-evans-trio-at-shelly-s-manne-hole-1778319336"
     }
   },
   "craft_contemporary": {

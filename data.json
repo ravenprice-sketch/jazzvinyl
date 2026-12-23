@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T15:29:05.308294+00:00",
-  "count": 696,
+  "updated": "2026-12-23T15:25:33.678919+00:00",
+  "count": 695,
   "items": [
     {
       "id": "15518761517247",
@@ -12485,6 +12485,26 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
+      "id": "7699757564110",
+      "label_id": "analogue_productions",
+      "title": "Bill Evans Trio - Explorations - Analogue Productions 45rpm LP",
+      "url": "https://www.theingroove.com/products/bill-evans-trio-explorations-analogue-productions-45rpm-lp",
+      "price": "59.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AJAZ_9351__12984__01152009112959-9125.jpg?v=1779318628",
+      "published_at": "2026-05-22T16:11:40-07:00",
+      "created_at": "2026-05-20T16:12:55-07:00",
+      "specs": [
+        "AAA",
+        "180g",
+        "45 RPM"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Bill+Evans+Trio+Explorations",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-12-08T19:57:13.816019+00:00"
+    },
+    {
       "id": "7663532671182",
       "label_id": "analogue_productions",
       "title": "Bill Evans Trio - At Shelly's Manne-Hole - Analogue Productions LP",
@@ -12501,6 +12521,7 @@
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Bill+Evans+Trio+At+Shelly%27s+Manne-Hole",
       "label_name": "Analogue Productions — Jazz",
+      "release_date": "2027-01-08",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
@@ -12578,26 +12599,6 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
-      "id": "7699757564110",
-      "label_id": "analogue_productions",
-      "title": "Bill Evans Trio - Explorations - Analogue Productions 45rpm LP",
-      "url": "https://www.theingroove.com/products/bill-evans-trio-explorations-analogue-productions-45rpm-lp",
-      "price": "59.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AJAZ_9351__12984__01152009112959-9125.jpg?v=1779318628",
-      "published_at": "2026-05-22T16:11:40-07:00",
-      "created_at": "2026-05-20T16:12:55-07:00",
-      "specs": [
-        "AAA",
-        "180g",
-        "45 RPM"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Bill+Evans+Trio+Explorations",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-12-08T19:57:13.816019+00:00"
-    },
-    {
       "id": "7542901768398",
       "label_id": "analogue_productions",
       "title": "Ella Fitzgerald - Fine and Mellow - Analogue Productions Pablo LP",
@@ -12614,26 +12615,6 @@
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-09-07T13:50:23.276471+00:00"
-    },
-    {
-      "id": "6569239445710",
-      "label_id": "analogue_productions",
-      "title": "Rob Wasserman - Duets - Analogue Productions 45 RPM LP",
-      "url": "https://www.theingroove.com/products/rob-wasserman-duets-analogue-productions-45-rpm-lp",
-      "price": "59.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AAPP_118-45__146915__11012019104427-7866.jpg?v=1785125334",
-      "published_at": "2021-04-02T18:54:11-07:00",
-      "created_at": "2021-04-02T18:54:12-07:00",
-      "specs": [
-        "180g",
-        "45 RPM",
-        "Gatefold"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Rob+Wasserman+Duets",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
       "id": "uv_pepper-adams-pepper-adams-plays-charles-mingus-blue-note-tone-poet-edition",
