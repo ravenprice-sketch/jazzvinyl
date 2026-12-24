@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:25:33.678919+00:00",
+  "updated": "2026-12-24T15:19:13.388429+00:00",
   "count": 695,
   "items": [
     {
@@ -12466,6 +12466,24 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
+      "id": "6569016787150",
+      "label_id": "analogue_productions",
+      "title": "Holly Cole Trio - Don't Smoke In Bed - Analogue Productions 33rpm LP",
+      "url": "https://www.theingroove.com/products/holly-cole-trio-dont-smoke-in-bed-analog-productions-lp",
+      "price": "39.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AAPP_049__125449__02182020010738-9033.jpg?v=1784329431",
+      "published_at": "2021-04-02T15:20:26-07:00",
+      "created_at": "2021-04-02T15:20:27-07:00",
+      "specs": [
+        "Gatefold"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Holly+Cole+Trio+Don%27t+Smoke+In+Bed",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
       "id": "6569201270990",
       "label_id": "analogue_productions",
       "title": "Billie Holiday - Songs For Distingue Lovers - Analogue Productions LP",
@@ -12576,24 +12594,6 @@
       ],
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Ella+Fitzgerald+%26+Oscar+Peterson+Ella+and+Oscar",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
-      "id": "6569016787150",
-      "label_id": "analogue_productions",
-      "title": "Holly Cole Trio - Don't Smoke In Bed - Analogue Productions 33rpm LP",
-      "url": "https://www.theingroove.com/products/holly-cole-trio-dont-smoke-in-bed-analog-productions-lp",
-      "price": "39.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AAPP_049__125449__02182020010738-9033.jpg?v=1784329431",
-      "published_at": "2021-04-02T15:20:26-07:00",
-      "created_at": "2021-04-02T15:20:27-07:00",
-      "specs": [
-        "Gatefold"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Holly+Cole+Trio+Don%27t+Smoke+In+Bed",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
