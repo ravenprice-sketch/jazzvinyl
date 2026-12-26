@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:24:07.587898+00:00",
+  "updated": "2026-12-26T14:37:10.278053+00:00",
   "count": 695,
   "items": [
     {
@@ -6716,7 +6716,7 @@
       "label_id": "craft_ojc",
       "title": "Kenny Drew Trio (Original Jazz Classics Series) (180g LP)",
       "url": "https://craftrecordings.com/products/kenny-drew-trio-original-jazz-classics-series-180g-lp",
-      "price": "39.00",
+      "price": "19.50",
       "image": "https://cdn.shopify.com/s/files/1/0015/0840/9399/files/CR00863KennyDrew-TrioPackShotwobi.png?v=1750449071",
       "published_at": "2025-06-25T09:30:05-05:00",
       "created_at": "2025-06-20T14:49:40-05:00",
@@ -10245,6 +10245,27 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
+      "id": "7595138678990",
+      "label_id": "analogue_productions",
+      "title": "Sonny Rollins - Way Out West - Analogue Productions 45RPM UHQR LP",
+      "url": "https://www.theingroove.com/products/pre-order-sonny-rollins-way-out-west-analogue-productions-45rpm-uhqr-lp",
+      "price": "149.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AUHQR_0021-45__189245__07292025094724-3971.jpg?v=1754000605",
+      "published_at": "2025-07-31T14:48:45-07:00",
+      "created_at": "2025-07-31T14:28:30-07:00",
+      "specs": [
+        "AAA",
+        "200g",
+        "45 RPM",
+        "Gatefold"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Sonny+Rollins+Way+Out+West",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
       "id": "7360835682510",
       "label_id": "analogue_productions",
       "title": "Clark Terry, Freddie Hubbard, Dizzy Gillespie, Oscar Peterson - The Alternate Blues - Analogue Productions Pablo LP",
@@ -10278,27 +10299,6 @@
       ],
       "preorder": false,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Billie+Holiday+All+Or+Nothing+At+All",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
-      "id": "7595138678990",
-      "label_id": "analogue_productions",
-      "title": "Sonny Rollins - Way Out West - Analogue Productions 45RPM UHQR LP",
-      "url": "https://www.theingroove.com/products/pre-order-sonny-rollins-way-out-west-analogue-productions-45rpm-uhqr-lp",
-      "price": "149.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/AUHQR_0021-45__189245__07292025094724-3971.jpg?v=1754000605",
-      "published_at": "2025-07-31T14:48:45-07:00",
-      "created_at": "2025-07-31T14:28:30-07:00",
-      "specs": [
-        "AAA",
-        "200g",
-        "45 RPM",
-        "Gatefold"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Sonny+Rollins+Way+Out+West",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
