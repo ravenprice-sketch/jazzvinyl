@@ -6530,7 +6530,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -7170,7 +7170,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -15021,6 +15021,26 @@
       "discs": 2,
       "image": "https://upcomingvinyl.com/pics/covers/b/bill-evans-trio-at-shelly-s-manne-hole-1778319336.jpg",
       "url": "https://upcomingvinyl.com/record/bill-evans-trio-at-shelly-s-manne-hole-1778319336"
+    },
+    "festival-quartet-schubert-trout-quintet": {
+      "slug": "festival-quartet-schubert-trout-quintet",
+      "title": "Festival Quartet - Schubert: Trout Quintet",
+      "release_date": "2027-01-15",
+      "styles": [],
+      "discs": 4,
+      "image": "https://upcomingvinyl.com/pics/covers/f/festival-quartet-schubert-trout-quintet.jpg",
+      "url": "https://upcomingvinyl.com/record/festival-quartet-schubert-trout-quintet"
+    },
+    "ry-cooder-paradise-and-lunch": {
+      "slug": "ry-cooder-paradise-and-lunch",
+      "title": "Ry Cooder - Paradise And Lunch",
+      "release_date": "2027-01-15",
+      "styles": [
+        "blues"
+      ],
+      "discs": 2,
+      "image": "https://upcomingvinyl.com/pics/covers/r/ry-cooder-paradise-and-lunch.jpg",
+      "url": "https://upcomingvinyl.com/record/ry-cooder-paradise-and-lunch"
     }
   },
   "craft_contemporary": {

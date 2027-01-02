@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:17:32.266487+00:00",
+  "updated": "2027-01-02T15:00:15.660859+00:00",
   "count": 696,
   "items": [
     {
@@ -6616,7 +6616,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -7121,7 +7121,7 @@
         "AAA",
         "180g"
       ],
-      "preorder": false,
+      "preorder": true,
       "label_name": "Craft Recordings — OJC Series",
       "blurb": "",
       "first_seen": "2026-06-06T15:13:39.393119+00:00"
@@ -10187,6 +10187,25 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
+      "id": "7327191662798",
+      "label_id": "analogue_productions",
+      "title": "John Coltrane - Ballads Analogue Productions 45rpm UHQR LP",
+      "url": "https://www.theingroove.com/products/pre-order-john-coltrane-ballads-analogue-productions-45rpm-uhqr-lp",
+      "price": "149.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/TEMPAUHQR_0008-45__175753__02062024021116-4471.jpg?v=1707330187",
+      "published_at": "2024-02-07T11:24:06-07:00",
+      "created_at": "2024-02-07T11:22:58-07:00",
+      "specs": [
+        "200g",
+        "45 RPM"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=John+Coltrane+Ballads+Analogue+Productions+UHQR",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
       "id": "6569009119438",
       "label_id": "analogue_productions",
       "title": "Julie London - Julie Is Her Name - Analogue Productions 45rpm LP",
@@ -10202,25 +10221,6 @@
       ],
       "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Julie+London+Julie+Is+Her+Name",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
-      "id": "7327191662798",
-      "label_id": "analogue_productions",
-      "title": "John Coltrane - Ballads Analogue Productions 45rpm UHQR LP",
-      "url": "https://www.theingroove.com/products/pre-order-john-coltrane-ballads-analogue-productions-45rpm-uhqr-lp",
-      "price": "149.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/TEMPAUHQR_0008-45__175753__02062024021116-4471.jpg?v=1707330187",
-      "published_at": "2024-02-07T11:24:06-07:00",
-      "created_at": "2024-02-07T11:22:58-07:00",
-      "specs": [
-        "200g",
-        "45 RPM"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=John+Coltrane+Ballads+Analogue+Productions+UHQR",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
@@ -11361,6 +11361,25 @@
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
     },
     {
+      "id": "7249671454926",
+      "label_id": "analogue_productions",
+      "title": "Jackie McLean - 4, 5, and 6  - Analogue Productions Mono LP",
+      "url": "https://www.theingroove.com/products/jackie-mclean-4-5-and-6-analogue-productions-mono-lp",
+      "price": "39.99",
+      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/APRJ_7048__77084__08192011122355-2936.jpg?v=1693609466",
+      "published_at": "2023-09-01T16:04:34-07:00",
+      "created_at": "2023-09-01T16:04:21-07:00",
+      "specs": [
+        "180g",
+        "Mono"
+      ],
+      "preorder": false,
+      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Jackie+McLean+4%2C+5%2C+and+6",
+      "label_name": "Analogue Productions — Jazz",
+      "blurb": "",
+      "first_seen": "2026-06-25T09:48:47.720963+00:00"
+    },
+    {
       "id": "7232336691406",
       "label_id": "analogue_productions",
       "title": "Eddie 'Lockjaw' Davis & Johnny Griffin Quintet - The Tenor Scene - Analogue Productions LP",
@@ -11464,25 +11483,6 @@
       ],
       "preorder": true,
       "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Count+Basie+88+Basie+Street",
-      "label_name": "Analogue Productions — Jazz",
-      "blurb": "",
-      "first_seen": "2026-06-25T09:48:47.720963+00:00"
-    },
-    {
-      "id": "7249671454926",
-      "label_id": "analogue_productions",
-      "title": "Jackie McLean - 4, 5, and 6  - Analogue Productions Mono LP",
-      "url": "https://www.theingroove.com/products/jackie-mclean-4-5-and-6-analogue-productions-mono-lp",
-      "price": "39.99",
-      "image": "https://cdn.shopify.com/s/files/1/0558/5027/0926/files/APRJ_7048__77084__08192011122355-2936.jpg?v=1693609466",
-      "published_at": "2023-09-01T16:04:34-07:00",
-      "created_at": "2023-09-01T16:04:21-07:00",
-      "specs": [
-        "180g",
-        "Mono"
-      ],
-      "preorder": false,
-      "search_url": "https://store.acousticsounds.com/index.cfm?get=results&SearchText=Jackie+McLean+4%2C+5%2C+and+6",
       "label_name": "Analogue Productions — Jazz",
       "blurb": "",
       "first_seen": "2026-06-25T09:48:47.720963+00:00"
